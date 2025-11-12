@@ -1,0 +1,78 @@
+/* ================= common css part start ================== */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+body{
+    background: #87BAC3;
+}
+/* ================= common css part end ================== */
+
+/* ===================== main_row start ======================= */
+.main_row{
+    padding: 10px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main_row ul{
+    display: flex;
+    gap: 20px;
+}
+
+.main_row ul li a{
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+    padding: 20px 10px;
+    transition: all linear .3s;
+}
+/* ===================== main_row end ======================= */
+
+/* ================= drop down part start here ================== */
+.main_row ul li{
+    position: relative;
+}
+.main_row ul li> ul {
+    width: 170px ;
+    display: flex;
+    background: rgb(240, 190, 190);
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    display: none;
+   
+
+   
+}
+.main_row ul li ul a:hover {
+    background: green;
+    width: 100%;
+    border-radius: 10px;
+}
+.main_row ul li:hover > ul{
+    display: block;
+}
+.main_row ul li ul li ul li a:hover{
+    display: block;
+}
+.main_row ul li ul li ul {
+    background: aqua;
+    border: 1px solid rgb(61, 180, 227);
+    position: absolute;
+    top:50%;
+    left: 100%;
+    display: none;
+}
+
+/* ================= drop down part end here ================= */
